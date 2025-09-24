@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+pymupdf
+sentence-transformers
+faiss-cpu
+rank-bm25
+numpy
+tqdm
