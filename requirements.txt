@@ -7,3 +7,5 @@ faiss-cpu
 rank-bm25
 numpy
 tqdm
+google-generativeai
+

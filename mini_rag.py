@@ -7,6 +7,12 @@ from rank_bm25 import BM25Okapi
 from fastapi import FastAPI
 from pydantic import BaseModel
 import uvicorn
+import google.generativeai as genai
+
+# Configure with your API key
+genai.configure(api_key="AIzaSyApLPsrznTDCrfn0f56rAHzTxYKSmRyWIk")
+
+model = genai.GenerativeModel("gemini-1.5-flash")
 
 def chunk_text(text, chunk_size=200, overlap=50):
     """
@@ -139,6 +145,8 @@ def build_answer(results, threshold=0.3):
     answer = top["text"][:300]  # crude extractive snippet
     citation = f"{top['doc_id']} (page {top['page']})"
     return {"answer": answer, "citation": citation}
+
+
 
 
 app = FastAPI()
