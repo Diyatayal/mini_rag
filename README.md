@@ -21,15 +21,3 @@ This project implements a **Retrieval-Augmented Generation (RAG)** pipeline usin
 
 ---
 
-## 📂 Project Structure
-mini_rag/
-│── data/ # PDF files go here
-│── chunks.db # SQLite DB of text chunks
-│── faiss.index # FAISS index (auto-generated)
-│── id_map.pkl # ID mapping for FAISS chunks
-│── mini_rag.py # Main script (server + pipeline)
-│── requirements.txt # Python dependencies
-│── README.md # Project documentation
-
-
-
